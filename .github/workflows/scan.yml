@@ -1,0 +1,35 @@
+name: Auto NSE 5M ORB Scanner
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '30 12 * * 1-5'
+    - cron: '50 3 * * 1-5'
+
+permissions:
+  contents: write
+
+jobs:
+  scan-stocks:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install Dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run ORB Scanner
+        run: python scanner.py
+
+      - name: Commit & Push Updated JSON
+        run: |
+          git config --local user.email "action@github.com"
+          git config --local user.name "ORB Scanner Bot"
+          git add orb_picks.json
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Update ORB picks" && git push)
