@@ -12,7 +12,7 @@
     "rvol": 1.0,
     "setup": "nr7",
     "conviction": 92,
-    "updated_at": "2026-12-03T08:30:40.528725+05:30"
+    "updated_at": "2026-12-03T08:41:08.002234+05:30"
   },
   {
     "symbol": "SHRIRAMFIN",
@@ -27,7 +27,7 @@
     "rvol": 1.0,
     "setup": "nr7",
     "conviction": 92,
-    "updated_at": "2026-12-03T08:30:40.528725+05:30"
+    "updated_at": "2026-12-03T08:41:08.002234+05:30"
   },
   {
     "symbol": "HCLTECH",
@@ -42,7 +42,7 @@
     "rvol": 1.0,
     "setup": "inside",
     "conviction": 88,
-    "updated_at": "2026-12-03T08:30:40.528725+05:30"
+    "updated_at": "2026-12-03T08:41:08.002234+05:30"
   },
   {
     "symbol": "GRASIM",
@@ -57,7 +57,7 @@
     "rvol": 1.0,
     "setup": "inside",
     "conviction": 88,
-    "updated_at": "2026-12-03T08:30:40.528725+05:30"
+    "updated_at": "2026-12-03T08:41:08.002234+05:30"
   },
   {
     "symbol": "BPCL",
@@ -72,7 +72,7 @@
     "rvol": 1.0,
     "setup": "inside",
     "conviction": 88,
-    "updated_at": "2026-12-03T08:30:40.528725+05:30"
+    "updated_at": "2026-12-03T08:41:08.002234+05:30"
   },
   {
     "symbol": "BEL",
@@ -87,7 +87,7 @@
     "rvol": 1.0,
     "setup": "inside",
     "conviction": 88,
-    "updated_at": "2026-12-03T08:30:40.528725+05:30"
+    "updated_at": "2026-12-03T08:41:08.002234+05:30"
   },
   {
     "symbol": "BANKBARODA",
@@ -102,7 +102,7 @@
     "rvol": 1.0,
     "setup": "inside",
     "conviction": 88,
-    "updated_at": "2026-12-03T08:30:40.528725+05:30"
+    "updated_at": "2026-12-03T08:41:08.002234+05:30"
   },
   {
     "symbol": "VEDL",
@@ -117,6 +117,6 @@
     "rvol": 1.0,
     "setup": "nr7",
     "conviction": 82,
-    "updated_at": "2026-12-03T08:30:40.528725+05:30"
+    "updated_at": "2026-12-03T08:41:08.002234+05:30"
   }
 ]
