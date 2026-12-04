@@ -8,11 +8,11 @@
     "open": 2615.4,
     "orb_high": 2634.2,
     "orb_low": 2613.2,
-    "ltp": 2609.0,
+    "ltp": 2612.9,
     "rvol": 2.48,
     "setup": "nr7",
     "conviction": 98,
-    "updated_at": "2026-12-04T10:20:42.467672+05:30"
+    "updated_at": "2026-12-05T02:34:07.757352+05:30"
   },
   {
     "symbol": "WIPRO",
@@ -23,11 +23,11 @@
     "open": 192.0,
     "orb_high": 193.5,
     "orb_low": 191.78,
-    "ltp": 193.51,
+    "ltp": 195.49,
     "rvol": 5.11,
     "setup": "hvc",
     "conviction": 96,
-    "updated_at": "2026-12-04T10:20:42.467672+05:30"
+    "updated_at": "2026-12-05T02:34:07.757352+05:30"
   },
   {
     "symbol": "TCS",
@@ -38,11 +38,11 @@
     "open": 2525.0,
     "orb_high": 2550.2,
     "orb_low": 2525.0,
-    "ltp": 2559.0,
+    "ltp": 2546.0,
     "rvol": 4.15,
     "setup": "hvc",
     "conviction": 96,
-    "updated_at": "2026-12-04T10:20:42.467672+05:30"
+    "updated_at": "2026-12-05T02:34:07.757352+05:30"
   },
   {
     "symbol": "INFY",
@@ -53,11 +53,11 @@
     "open": 1161.9,
     "orb_high": 1179.2,
     "orb_low": 1161.9,
-    "ltp": 1176.4,
+    "ltp": 1171.3,
     "rvol": 3.56,
     "setup": "nr7",
     "conviction": 92,
-    "updated_at": "2026-12-04T10:20:42.467672+05:30"
+    "updated_at": "2026-12-05T02:34:07.757352+05:30"
   },
   {
     "symbol": "SHRIRAMFIN",
@@ -68,11 +68,11 @@
     "open": 910.75,
     "orb_high": 910.75,
     "orb_low": 900.4,
-    "ltp": 904.0,
+    "ltp": 903.95,
     "rvol": 1.42,
     "setup": "nr7",
     "conviction": 92,
-    "updated_at": "2026-12-04T10:20:42.467672+05:30"
+    "updated_at": "2026-12-05T02:34:07.757352+05:30"
   },
   {
     "symbol": "LT",
@@ -83,11 +83,11 @@
     "open": 4140.5,
     "orb_high": 4140.5,
     "orb_low": 4118.4,
-    "ltp": 4120.2,
+    "ltp": 4110.7,
     "rvol": 1.0,
     "setup": "nr7",
     "conviction": 92,
-    "updated_at": "2026-12-04T10:20:42.467672+05:30"
+    "updated_at": "2026-12-05T02:34:07.757352+05:30"
   },
   {
     "symbol": "AXISBANK",
@@ -98,11 +98,11 @@
     "open": 1412.3,
     "orb_high": 1412.3,
     "orb_low": 1401.5,
-    "ltp": 1448.1,
+    "ltp": 1443.0,
     "rvol": 1.0,
     "setup": "nr7",
     "conviction": 92,
-    "updated_at": "2026-12-04T10:20:42.467672+05:30"
+    "updated_at": "2026-12-05T02:34:07.757352+05:30"
   },
   {
     "symbol": "BAJAJFINSV",
@@ -113,10 +113,10 @@
     "open": 1806.1,
     "orb_high": 1806.1,
     "orb_low": 1796.6,
-    "ltp": 1797.2,
+    "ltp": 1776.6,
     "rvol": 1.0,
     "setup": "nr7",
     "conviction": 92,
-    "updated_at": "2026-12-04T10:20:42.467672+05:30"
+    "updated_at": "2026-12-05T02:34:07.757352+05:30"
   }
 ]
