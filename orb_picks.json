@@ -1,80 +1,5 @@
 [
   {
-    "symbol": "ADANIENT",
-    "sector": "NIFTY METAL",
-    "prev_close": 2601.0,
-    "prev_high": 2625.1,
-    "prev_low": 2570.0,
-    "open": 2615.4,
-    "orb_high": 2634.2,
-    "orb_low": 2613.2,
-    "ltp": 2612.9,
-    "rvol": 2.48,
-    "setup": "nr7",
-    "conviction": 98,
-    "updated_at": "2026-12-05T02:34:07.757352+05:30"
-  },
-  {
-    "symbol": "WIPRO",
-    "sector": "NIFTY IT",
-    "prev_close": 190.55,
-    "prev_high": 194.97,
-    "prev_low": 189.9,
-    "open": 192.0,
-    "orb_high": 193.5,
-    "orb_low": 191.78,
-    "ltp": 195.49,
-    "rvol": 5.11,
-    "setup": "hvc",
-    "conviction": 96,
-    "updated_at": "2026-12-05T02:34:07.757352+05:30"
-  },
-  {
-    "symbol": "TCS",
-    "sector": "NIFTY IT",
-    "prev_close": 2500.0,
-    "prev_high": 2553.7,
-    "prev_low": 2486.0,
-    "open": 2525.0,
-    "orb_high": 2550.2,
-    "orb_low": 2525.0,
-    "ltp": 2546.0,
-    "rvol": 4.15,
-    "setup": "hvc",
-    "conviction": 96,
-    "updated_at": "2026-12-05T02:34:07.757352+05:30"
-  },
-  {
-    "symbol": "INFY",
-    "sector": "NIFTY IT",
-    "prev_close": 1151.8,
-    "prev_high": 1173.0,
-    "prev_low": 1146.8,
-    "open": 1161.9,
-    "orb_high": 1179.2,
-    "orb_low": 1161.9,
-    "ltp": 1171.3,
-    "rvol": 3.56,
-    "setup": "nr7",
-    "conviction": 92,
-    "updated_at": "2026-12-05T02:34:07.757352+05:30"
-  },
-  {
-    "symbol": "SHRIRAMFIN",
-    "sector": "NIFTY FIN",
-    "prev_close": 916.35,
-    "prev_high": 927.0,
-    "prev_low": 908.65,
-    "open": 910.75,
-    "orb_high": 910.75,
-    "orb_low": 900.4,
-    "ltp": 903.95,
-    "rvol": 1.42,
-    "setup": "nr7",
-    "conviction": 92,
-    "updated_at": "2026-12-05T02:34:07.757352+05:30"
-  },
-  {
     "symbol": "LT",
     "sector": "NIFTY INFRA",
     "prev_close": 4130.0,
@@ -87,7 +12,7 @@
     "rvol": 1.0,
     "setup": "nr7",
     "conviction": 92,
-    "updated_at": "2026-12-05T02:34:07.757352+05:30"
+    "updated_at": "2026-12-05T09:58:09.921431+05:30"
   },
   {
     "symbol": "AXISBANK",
@@ -102,7 +27,22 @@
     "rvol": 1.0,
     "setup": "nr7",
     "conviction": 92,
-    "updated_at": "2026-12-05T02:34:07.757352+05:30"
+    "updated_at": "2026-12-05T09:58:09.921431+05:30"
+  },
+  {
+    "symbol": "ADANIENT",
+    "sector": "NIFTY METAL",
+    "prev_close": 2601.0,
+    "prev_high": 2625.1,
+    "prev_low": 2570.0,
+    "open": 2615.4,
+    "orb_high": 2634.2,
+    "orb_low": 2613.2,
+    "ltp": 2612.9,
+    "rvol": 1.0,
+    "setup": "nr7",
+    "conviction": 92,
+    "updated_at": "2026-12-05T09:58:09.921431+05:30"
   },
   {
     "symbol": "BAJAJFINSV",
@@ -117,6 +57,66 @@
     "rvol": 1.0,
     "setup": "nr7",
     "conviction": 92,
-    "updated_at": "2026-12-05T02:34:07.757352+05:30"
+    "updated_at": "2026-12-05T09:58:09.921431+05:30"
+  },
+  {
+    "symbol": "EICHERMOT",
+    "sector": "NIFTY AUTO",
+    "prev_close": 8172.0,
+    "prev_high": 8172.0,
+    "prev_low": 8051.0,
+    "open": 8142.0,
+    "orb_high": 8142.0,
+    "orb_low": 8108.5,
+    "ltp": 8100.0,
+    "rvol": 1.0,
+    "setup": "nr7",
+    "conviction": 92,
+    "updated_at": "2026-12-05T09:58:09.921431+05:30"
+  },
+  {
+    "symbol": "ASIANPAINT",
+    "sector": "NIFTY CONSUMER",
+    "prev_close": 2586.8,
+    "prev_high": 2586.8,
+    "prev_low": 2559.0,
+    "open": 2600.8,
+    "orb_high": 2600.8,
+    "orb_low": 2588.6,
+    "ltp": 2576.3,
+    "rvol": 1.0,
+    "setup": "nr7",
+    "conviction": 92,
+    "updated_at": "2026-12-05T09:58:09.921431+05:30"
+  },
+  {
+    "symbol": "SHRIRAMFIN",
+    "sector": "NIFTY FIN",
+    "prev_close": 916.35,
+    "prev_high": 927.0,
+    "prev_low": 908.65,
+    "open": 910.75,
+    "orb_high": 910.75,
+    "orb_low": 900.4,
+    "ltp": 903.95,
+    "rvol": 1.0,
+    "setup": "nr7",
+    "conviction": 92,
+    "updated_at": "2026-12-05T09:58:09.921431+05:30"
+  },
+  {
+    "symbol": "BAJAJ-AUTO",
+    "sector": "NIFTY AUTO",
+    "prev_close": 10170.0,
+    "prev_high": 10345.0,
+    "prev_low": 10119.0,
+    "open": 10132.0,
+    "orb_high": 10143.0,
+    "orb_low": 10088.0,
+    "ltp": 10027.0,
+    "rvol": 1.0,
+    "setup": "inside",
+    "conviction": 88,
+    "updated_at": "2026-12-05T09:58:09.921431+05:30"
   }
 ]
