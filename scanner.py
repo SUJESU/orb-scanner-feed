@@ -31,83 +31,75 @@ def run_scanner():
     all_scanned = []
     now_dt = datetime.now(IST)
     now_ist = now_dt.isoformat()
-
-    # Pre-market session check (9:08 AM to 9:15 AM IST)
-    is_premarket = (now_dt.hour == 9 and 8 <= now_dt.minute < 15)
+    # மாலை 3:35 PM-க்குப் பிறகு அல்லது காலை 9:15 AM-க்கு முன்பு இருந்தால் Evening Prep Mode
+    is_evening_prep = (now_dt.hour > 15 or (now_dt.hour == 15 and now_dt.minute >= 35)) or (now_dt.hour < 9 or (now_dt.hour == 9 and now_dt.minute < 15))
 
     for ticker, sector in FNO_WATCHLIST:
         try:
-            daily = yf.download(ticker, period="10d", interval="1d", progress=False)
+            daily = yf.download(ticker, period="12d", interval="1d", progress=False)
             if len(daily) < 8:
                 continue
             if isinstance(daily.columns, pd.MultiIndex):
                 daily.columns = daily.columns.get_level_values(0)
 
-            prev_day = daily.iloc[-2]
-            prev_close = float(prev_day["Close"])
-            prev_high = float(prev_day["High"])
-            prev_low = float(prev_day["Low"])
-
-            # NR7 & Inside Bar Compression
             daily["Range"] = daily["High"] - daily["Low"]
-            is_nr7 = bool(daily["Range"].iloc[-2] == daily["Range"].iloc[-8:-1].min())
-            day_before = daily.iloc[-3]
-            is_inside = bool(prev_high <= float(day_before["High"]) and prev_low >= float(day_before["Low"]))
 
-            # Live / Intraday 5m Data
-            intra = yf.download(ticker, period="1d", interval="5m", progress=False)
-            if intra.empty:
-                continue
-            if isinstance(intra.columns, pd.MultiIndex):
-                intra.columns = intra.columns.get_level_values(0)
+            if is_evening_prep:
+                # Evening Mode: இன்றைய முடிந்த கேண்டிலை (iloc[-1]) வைத்து நாளைக்கான NR7 கணக்கிடுதல்
+                target_day = daily.iloc[-1]
+                prev_day = daily.iloc[-2]
+                is_nr7 = bool(daily["Range"].iloc[-1] == daily["Range"].iloc[-7:].min())
+                is_inside = bool(float(target_day["High"]) <= float(prev_day["High"]) and float(target_day["Low"]) >= float(prev_day["Low"]))
 
-            first_5m = intra.iloc[0]
-            latest_candle = intra.iloc[-1]
+                prev_close = float(target_day["Close"])
+                prev_high = float(target_day["High"])
+                prev_low = float(target_day["Low"])
+                open_price = prev_close
+                orb_high = prev_high
+                orb_low = prev_low
+                ltp = prev_close
 
-            open_price = float(first_5m["Open"])
-            orb_high = float(first_5m["High"])
-            orb_low = float(first_5m["Low"])
-            ltp = float(latest_candle["Close"])
-
-            # Pre-Market Gap % & Candle Tightness
-            gap_pct = abs((open_price - prev_close) / prev_close) * 100
-            candle_pct = ((orb_high - orb_low) / orb_low) * 100 if orb_low > 0 else 0
-
-            avg_vol = daily["Volume"].iloc[-8:-1].mean() / 75
-            first_5m_vol = float(first_5m["Volume"])
-            rvol = round(first_5m_vol / avg_vol, 2) if avg_vol > 0 else 1.2
-
-            # High-Accuracy Conviction Score (Max 100)
-            conviction = 50
-            if is_nr7:
-                conviction += 18
-                setup_tag = "nr7"
-            elif is_inside:
-                conviction += 14
-                setup_tag = "inside"
-            elif rvol >= 1.8:
-                conviction += 12
-                setup_tag = "hvc"
+                avg_vol = daily["Volume"].iloc[-8:-1].mean()
+                rvol = round(float(target_day["Volume"]) / avg_vol, 2) if avg_vol > 0 else 1.2
+                setup_tag = "nr7" if is_nr7 else ("inside" if is_inside else "hvc")
             else:
-                setup_tag = "premarket" if is_premarket else "live"
+                # Live Market Mode (9:15 AM - 3:30 PM)
+                prev_day = daily.iloc[-2]
+                day_before = daily.iloc[-3]
+                prev_close = float(prev_day["Close"])
+                prev_high = float(prev_day["High"])
+                prev_low = float(prev_day["Low"])
+                is_nr7 = bool(daily["Range"].iloc[-2] == daily["Range"].iloc[-8:-1].min())
+                is_inside = bool(prev_high <= float(day_before["High"]) and prev_low >= float(day_before["Low"]))
 
-            # Sweet-spot Pre-Market Gap (0.25% to 1.35%) gets bonus points
-            if 0.25 <= gap_pct <= 1.35:
+                intra = yf.download(ticker, period="1d", interval="5m", progress=False)
+                if intra.empty:
+                    continue
+                if isinstance(intra.columns, pd.MultiIndex):
+                    intra.columns = intra.columns.get_level_values(0)
+
+                first_5m = intra.iloc[0]
+                latest_candle = intra.iloc[-1]
+                open_price = float(first_5m["Open"])
+                orb_high = float(first_5m["High"])
+                orb_low = float(first_5m["Low"])
+                ltp = float(latest_candle["Close"])
+
+                avg_vol = daily["Volume"].iloc[-8:-1].mean() / 75
+                rvol = round(float(first_5m["Volume"]) / avg_vol, 2) if avg_vol > 0 else 1.2
+                setup_tag = "nr7" if is_nr7 else ("inside" if is_inside else ("hvc" if rvol >= 1.8 else "live"))
+
+            conviction = 52
+            if is_nr7:
+                conviction += 20
+            elif is_inside:
+                conviction += 15
+            if rvol >= 2.0:
                 conviction += 14
-            elif gap_pct > 2.0:
-                conviction -= 15  # Over-extended gap penalty
+            elif rvol >= 1.4:
+                conviction += 8
 
-            # Tight 5-min candle (0.35% to 1.15%) gets bonus points
-            if 0.35 <= candle_pct <= 1.15:
-                conviction += 10
-
-            # High Institutional RVOL bonus
-            if rvol >= 2.2:
-                conviction += 10
-            elif rvol >= 1.5:
-                conviction += 5
-
-            conviction = min(max(conviction, 40), 98)
+            conviction = min(max(conviction, 45), 98)
 
             all_scanned.append({
                 "symbol": ticker.replace(".NS", ""),
@@ -127,13 +119,12 @@ def run_scanner():
         except Exception as e:
             print(f"Skipped {ticker}: {e}")
 
-    # Sort by Highest Conviction Accuracy first
     all_scanned.sort(key=lambda x: (x["conviction"], x["rvol"]), reverse=True)
     top_picks = all_scanned[:8]
 
     with open("orb_picks.json", "w", encoding="utf-8") as f:
         json.dump(top_picks, f, indent=2)
-    print(f"Saved Top {len(top_picks)} High-Conviction F&O Stocks at {now_ist}")
+    print(f"Mode={'EVENING' if is_evening_prep else 'LIVE'} | Saved Top {len(top_picks)} at {now_ist}")
 
 if __name__ == "__main__":
     run_scanner()
