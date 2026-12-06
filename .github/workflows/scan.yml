@@ -3,12 +3,12 @@ name: Auto NSE 5M ORB Scanner
 on:
   workflow_dispatch:
   schedule:
-    # 1. Evening 6:00 PM IST (12:30 UTC) - Day-Before Watchlist
-    - cron: '30 12 * * 1-5'
-    # 2. Morning 9:10 AM IST (03:40 UTC) - Pre-Market Open Filter
-    - cron: '40 3 * * 1-5'
-    # 3. Morning 9:20 AM IST (03:50 UTC) - 5-Min ORB Breakout Levels
-    - cron: '50 3 * * 1-5'
+    # 1. Evening 4:30 PM IST (11:00 UTC) - Market Close Next-Day NR7 Watchlist
+    - cron: '0 11 * * 1-5'
+    # 2. Evening 7:30 PM IST (14:00 UTC) - Backup Evening Sync
+    - cron: '0 14 * * 1-5'
+    # 3. Morning 9:22 AM IST (03:52 UTC) - Live 5-Min ORB Breakout Scan
+    - cron: '52 3 * * 1-5'
 
 permissions:
   contents: write
@@ -27,4 +27,4 @@ jobs:
           git config --local user.email "action@github.com"
           git config --local user.name "ORB Scanner Bot"
           git add orb_picks.json
-          git diff --quiet && git diff --staged --quiet || (git commit -m "Update Pre-Market & ORB picks" && git push)
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Update ORB picks" && git push)
