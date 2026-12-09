@@ -12,7 +12,7 @@
     "rvol": 1.0,
     "setup": "nr7",
     "conviction": 72,
-    "updated_at": "2026-12-09T22:48:05.588348+05:30"
+    "updated_at": "2026-12-09T22:56:16.129555+05:30"
   },
   {
     "symbol": "M&M",
@@ -27,7 +27,7 @@
     "rvol": 1.0,
     "setup": "nr7",
     "conviction": 72,
-    "updated_at": "2026-12-09T22:48:05.588348+05:30"
+    "updated_at": "2026-12-09T22:56:16.129555+05:30"
   },
   {
     "symbol": "DRREDDY",
@@ -42,7 +42,7 @@
     "rvol": 1.0,
     "setup": "nr7",
     "conviction": 72,
-    "updated_at": "2026-12-09T22:48:05.588348+05:30"
+    "updated_at": "2026-12-09T22:56:16.129555+05:30"
   },
   {
     "symbol": "APOLLOHOSP",
@@ -57,7 +57,7 @@
     "rvol": 1.0,
     "setup": "nr7",
     "conviction": 72,
-    "updated_at": "2026-12-09T22:48:05.588348+05:30"
+    "updated_at": "2026-12-09T22:56:16.129555+05:30"
   },
   {
     "symbol": "BPCL",
@@ -72,7 +72,7 @@
     "rvol": 1.0,
     "setup": "nr7",
     "conviction": 72,
-    "updated_at": "2026-12-09T22:48:05.588348+05:30"
+    "updated_at": "2026-12-09T22:56:16.129555+05:30"
   },
   {
     "symbol": "TRENT",
@@ -87,7 +87,7 @@
     "rvol": 1.0,
     "setup": "nr7",
     "conviction": 72,
-    "updated_at": "2026-12-09T22:48:05.588348+05:30"
+    "updated_at": "2026-12-09T22:56:16.129555+05:30"
   },
   {
     "symbol": "PNB",
@@ -102,7 +102,7 @@
     "rvol": 1.16,
     "setup": "inside",
     "conviction": 67,
-    "updated_at": "2026-12-09T22:48:05.588348+05:30"
+    "updated_at": "2026-12-09T22:56:16.129555+05:30"
   },
   {
     "symbol": "INFY",
@@ -117,6 +117,6 @@
     "rvol": 1.0,
     "setup": "inside",
     "conviction": 67,
-    "updated_at": "2026-12-09T22:48:05.588348+05:30"
+    "updated_at": "2026-12-09T22:56:16.129555+05:30"
   }
 ]
