@@ -12,7 +12,7 @@
     "rvol": 2.16,
     "setup": "hvc",
     "conviction": 66,
-    "updated_at": "2026-12-09T03:47:14.073354+05:30"
+    "updated_at": "2026-12-09T05:59:26.084298+05:30"
   },
   {
     "symbol": "BEL",
@@ -27,7 +27,7 @@
     "rvol": 1.96,
     "setup": "hvc",
     "conviction": 60,
-    "updated_at": "2026-12-09T03:47:14.073354+05:30"
+    "updated_at": "2026-12-09T05:59:26.084298+05:30"
   },
   {
     "symbol": "INFY",
@@ -42,7 +42,7 @@
     "rvol": 1.95,
     "setup": "hvc",
     "conviction": 60,
-    "updated_at": "2026-12-09T03:47:14.073354+05:30"
+    "updated_at": "2026-12-09T05:59:26.084298+05:30"
   },
   {
     "symbol": "BAJAJFINSV",
@@ -57,7 +57,7 @@
     "rvol": 1.93,
     "setup": "hvc",
     "conviction": 60,
-    "updated_at": "2026-12-09T03:47:14.073354+05:30"
+    "updated_at": "2026-12-09T05:59:26.084298+05:30"
   },
   {
     "symbol": "TITAN",
@@ -72,7 +72,7 @@
     "rvol": 1.76,
     "setup": "hvc",
     "conviction": 60,
-    "updated_at": "2026-12-09T03:47:14.073354+05:30"
+    "updated_at": "2026-12-09T05:59:26.084298+05:30"
   },
   {
     "symbol": "HCLTECH",
@@ -87,7 +87,7 @@
     "rvol": 1.57,
     "setup": "hvc",
     "conviction": 60,
-    "updated_at": "2026-12-09T03:47:14.073354+05:30"
+    "updated_at": "2026-12-09T05:59:26.084298+05:30"
   },
   {
     "symbol": "LT",
@@ -102,7 +102,7 @@
     "rvol": 1.5,
     "setup": "hvc",
     "conviction": 60,
-    "updated_at": "2026-12-09T03:47:14.073354+05:30"
+    "updated_at": "2026-12-09T05:59:26.084298+05:30"
   },
   {
     "symbol": "HEROMOTOCO",
@@ -117,6 +117,6 @@
     "rvol": 1.49,
     "setup": "hvc",
     "conviction": 60,
-    "updated_at": "2026-12-09T03:47:14.073354+05:30"
+    "updated_at": "2026-12-09T05:59:26.084298+05:30"
   }
 ]
