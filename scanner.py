@@ -27,12 +27,25 @@ FNO_WATCHLIST = [
     ("ZOMATO.NS", "NIFTY TECH"),
 ]
 
+def get_market_session(now_dt):
+    # Weekday check (0=Mon .. 4=Fri)
+    if now_dt.weekday() >= 5:
+        return "EVENING_NEXT_DAY"
+    mins = now_dt.hour * 60 + now_dt.minute
+    # 9:08 AM (548) to 9:19 AM (559) -> Pre-Open Completed
+    if 548 <= mins <= 559:
+        return "PRE_OPEN_READY"
+    # 9:20 AM (560) to 3:30 PM (930) -> Live 5-Min ORB Session
+    if 560 <= mins <= 930:
+        return "LIVE_5M_ORB"
+    # After 3:30 PM or Before 9:08 AM -> Next Trading Day Prep
+    return "EVENING_NEXT_DAY"
+
 def run_scanner():
     all_scanned = []
     now_dt = datetime.now(IST)
     now_ist = now_dt.isoformat()
-    # மாலை 3:35 PM-க்குப் பிறகு அல்லது காலை 9:15 AM-க்கு முன்பு இருந்தால் Evening Prep Mode
-    is_evening_prep = (now_dt.hour > 15 or (now_dt.hour == 15 and now_dt.minute >= 35)) or (now_dt.hour < 9 or (now_dt.hour == 9 and now_dt.minute < 15))
+    session = get_market_session(now_dt)
 
     for ticker, sector in FNO_WATCHLIST:
         try:
@@ -44,8 +57,8 @@ def run_scanner():
 
             daily["Range"] = daily["High"] - daily["Low"]
 
-            if is_evening_prep:
-                # Evening Mode: இன்றைய முடிந்த கேண்டிலை (iloc[-1]) வைத்து நாளைக்கான NR7 கணக்கிடுதல்
+            if session == "EVENING_NEXT_DAY":
+                # இன்று முடிந்த கேண்டிலை வைத்து நாளைக்கான NR7 / Inside Bar கணிப்பு
                 target_day = daily.iloc[-1]
                 prev_day = daily.iloc[-2]
                 is_nr7 = bool(daily["Range"].iloc[-1] == daily["Range"].iloc[-7:].min())
@@ -62,8 +75,28 @@ def run_scanner():
                 avg_vol = daily["Volume"].iloc[-8:-1].mean()
                 rvol = round(float(target_day["Volume"]) / avg_vol, 2) if avg_vol > 0 else 1.2
                 setup_tag = "nr7" if is_nr7 else ("inside" if is_inside else "hvc")
+
+            elif session == "PRE_OPEN_READY":
+                # காலை 9:08 AM Pre-Open முடிந்தவுடன் Opening Gap சரிபார்ப்பு
+                prev_day = daily.iloc[-2]
+                day_before = daily.iloc[-3]
+                prev_close = float(prev_day["Close"])
+                prev_high = float(prev_day["High"])
+                prev_low = float(prev_day["Low"])
+                is_nr7 = bool(daily["Range"].iloc[-2] == daily["Range"].iloc[-8:-1].min())
+                is_inside = bool(prev_high <= float(day_before["High"]) and prev_low >= float(day_before["Low"]))
+
+                # இன்றைய Pre-Open விலை (இல்லையெனில் prev_close)
+                today_row = daily.iloc[-1]
+                open_price = float(today_row["Open"]) if float(today_row["Open"]) > 0 else prev_close
+                orb_high = prev_high
+                orb_low = prev_low
+                ltp = open_price
+                rvol = 2.0 if is_nr7 else 1.6
+                setup_tag = "premarket"
+
             else:
-                # Live Market Mode (9:15 AM - 3:30 PM)
+                # LIVE_5M_ORB (காலை 9:20 AM-க்குப் பிறகு)
                 prev_day = daily.iloc[-2]
                 day_before = daily.iloc[-3]
                 prev_close = float(prev_day["Close"])
@@ -86,24 +119,31 @@ def run_scanner():
                 ltp = float(latest_candle["Close"])
 
                 avg_vol = daily["Volume"].iloc[-8:-1].mean() / 75
-                rvol = round(float(first_5m["Volume"]) / avg_vol, 2) if avg_vol > 0 else 1.2
+                rvol = round(float(first_5m["Volume"]) / avg_vol, 2) if avg_vol > 0 else 1.3
                 setup_tag = "nr7" if is_nr7 else ("inside" if is_inside else ("hvc" if rvol >= 1.8 else "live"))
 
-            conviction = 52
+            # Conviction Accuracy Score
+            gap_pct = abs((open_price - prev_close) / prev_close) * 100 if prev_close > 0 else 0
+            conviction = 55
             if is_nr7:
                 conviction += 20
             elif is_inside:
                 conviction += 15
+            if 0.20 <= gap_pct <= 1.40:
+                conviction += 12
+            elif gap_pct > 2.0:
+                conviction -= 12
             if rvol >= 2.0:
-                conviction += 14
+                conviction += 10
             elif rvol >= 1.4:
-                conviction += 8
+                conviction += 5
 
             conviction = min(max(conviction, 45), 98)
 
             all_scanned.append({
                 "symbol": ticker.replace(".NS", ""),
                 "sector": sector,
+                "session": session,
                 "prev_close": round(prev_close, 2),
                 "prev_high": round(prev_high, 2),
                 "prev_low": round(prev_low, 2),
@@ -124,7 +164,7 @@ def run_scanner():
 
     with open("orb_picks.json", "w", encoding="utf-8") as f:
         json.dump(top_picks, f, indent=2)
-    print(f"Mode={'EVENING' if is_evening_prep else 'LIVE'} | Saved Top {len(top_picks)} at {now_ist}")
+    print(f"Session={session} | Top {len(top_picks)} stocks saved at {now_ist}")
 
 if __name__ == "__main__":
     run_scanner()
