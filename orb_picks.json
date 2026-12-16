@@ -13,7 +13,7 @@
     "rvol": 1.16,
     "setup": "nr7",
     "conviction": 75,
-    "updated_at": "2026-12-16T20:20:38.006175+05:30"
+    "updated_at": "2026-12-16T20:26:54.787838+05:30"
   },
   {
     "symbol": "TATACONSUM",
@@ -29,7 +29,7 @@
     "rvol": 1.0,
     "setup": "nr7",
     "conviction": 75,
-    "updated_at": "2026-12-16T20:20:38.006175+05:30"
+    "updated_at": "2026-12-16T20:26:54.787838+05:30"
   },
   {
     "symbol": "HDFCLIFE",
@@ -45,7 +45,7 @@
     "rvol": 1.0,
     "setup": "nr7",
     "conviction": 75,
-    "updated_at": "2026-12-16T20:20:38.006175+05:30"
+    "updated_at": "2026-12-16T20:26:54.787838+05:30"
   },
   {
     "symbol": "SBIN",
@@ -61,7 +61,7 @@
     "rvol": 2.26,
     "setup": "hvc",
     "conviction": 65,
-    "updated_at": "2026-12-16T20:20:38.006175+05:30"
+    "updated_at": "2026-12-16T20:26:54.787838+05:30"
   },
   {
     "symbol": "JSWSTEEL",
@@ -77,7 +77,7 @@
     "rvol": 1.58,
     "setup": "hvc",
     "conviction": 60,
-    "updated_at": "2026-12-16T20:20:38.006175+05:30"
+    "updated_at": "2026-12-16T20:26:54.787838+05:30"
   },
   {
     "symbol": "INDUSINDBK",
@@ -93,7 +93,7 @@
     "rvol": 1.47,
     "setup": "hvc",
     "conviction": 60,
-    "updated_at": "2026-12-16T20:20:38.006175+05:30"
+    "updated_at": "2026-12-16T20:26:54.787838+05:30"
   },
   {
     "symbol": "KOTAKBANK",
@@ -109,7 +109,7 @@
     "rvol": 1.16,
     "setup": "hvc",
     "conviction": 55,
-    "updated_at": "2026-12-16T20:20:38.006175+05:30"
+    "updated_at": "2026-12-16T20:26:54.787838+05:30"
   },
   {
     "symbol": "SHRIRAMFIN",
@@ -125,6 +125,6 @@
     "rvol": 1.09,
     "setup": "hvc",
     "conviction": 55,
-    "updated_at": "2026-12-16T20:20:38.006175+05:30"
+    "updated_at": "2026-12-16T20:26:54.787838+05:30"
   }
 ]
