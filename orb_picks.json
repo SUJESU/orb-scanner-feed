@@ -13,7 +13,7 @@
     "rvol": 1.0,
     "setup": "nr7",
     "conviction": 75,
-    "updated_at": "2026-12-23T16:22:38.369373+05:30"
+    "updated_at": "2026-12-23T16:29:01.847355+05:30"
   },
   {
     "symbol": "HINDALCO",
@@ -29,7 +29,7 @@
     "rvol": 1.0,
     "setup": "nr7",
     "conviction": 75,
-    "updated_at": "2026-12-23T16:22:38.369373+05:30"
+    "updated_at": "2026-12-23T16:29:01.847355+05:30"
   },
   {
     "symbol": "RELIANCE",
@@ -45,7 +45,7 @@
     "rvol": 1.0,
     "setup": "nr7",
     "conviction": 75,
-    "updated_at": "2026-12-23T16:22:38.369373+05:30"
+    "updated_at": "2026-12-23T16:29:01.847355+05:30"
   },
   {
     "symbol": "SHRIRAMFIN",
@@ -61,7 +61,7 @@
     "rvol": 1.0,
     "setup": "nr7",
     "conviction": 75,
-    "updated_at": "2026-12-23T16:22:38.369373+05:30"
+    "updated_at": "2026-12-23T16:29:01.847355+05:30"
   },
   {
     "symbol": "HDFCLIFE",
@@ -77,7 +77,7 @@
     "rvol": 1.0,
     "setup": "nr7",
     "conviction": 75,
-    "updated_at": "2026-12-23T16:22:38.369373+05:30"
+    "updated_at": "2026-12-23T16:29:01.847355+05:30"
   },
   {
     "symbol": "INFY",
@@ -93,7 +93,7 @@
     "rvol": 1.0,
     "setup": "inside",
     "conviction": 70,
-    "updated_at": "2026-12-23T16:22:38.369373+05:30"
+    "updated_at": "2026-12-23T16:29:01.847355+05:30"
   },
   {
     "symbol": "DLF",
@@ -109,7 +109,7 @@
     "rvol": 1.0,
     "setup": "inside",
     "conviction": 70,
-    "updated_at": "2026-12-23T16:22:38.369373+05:30"
+    "updated_at": "2026-12-23T16:29:01.847355+05:30"
   },
   {
     "symbol": "HAVELLS",
@@ -125,6 +125,6 @@
     "rvol": 1.86,
     "setup": "hvc",
     "conviction": 60,
-    "updated_at": "2026-12-23T16:22:38.369373+05:30"
+    "updated_at": "2026-12-23T16:29:01.847355+05:30"
   }
 ]
