@@ -13,7 +13,7 @@
     "rvol": 1.0,
     "setup": "nr7",
     "conviction": 75,
-    "updated_at": "2026-12-24T16:24:26.413286+05:30"
+    "updated_at": "2026-12-24T16:28:36.884010+05:30"
   },
   {
     "symbol": "AXISBANK",
@@ -29,7 +29,7 @@
     "rvol": 1.0,
     "setup": "nr7",
     "conviction": 75,
-    "updated_at": "2026-12-24T16:24:26.413286+05:30"
+    "updated_at": "2026-12-24T16:28:36.884010+05:30"
   },
   {
     "symbol": "HINDALCO",
@@ -45,7 +45,7 @@
     "rvol": 1.0,
     "setup": "nr7",
     "conviction": 75,
-    "updated_at": "2026-12-24T16:24:26.413286+05:30"
+    "updated_at": "2026-12-24T16:28:36.884010+05:30"
   },
   {
     "symbol": "SHRIRAMFIN",
@@ -61,7 +61,7 @@
     "rvol": 1.0,
     "setup": "nr7",
     "conviction": 75,
-    "updated_at": "2026-12-24T16:24:26.413286+05:30"
+    "updated_at": "2026-12-24T16:28:36.884010+05:30"
   },
   {
     "symbol": "DRREDDY",
@@ -77,7 +77,7 @@
     "rvol": 1.0,
     "setup": "inside",
     "conviction": 70,
-    "updated_at": "2026-12-24T16:24:26.413286+05:30"
+    "updated_at": "2026-12-24T16:28:36.884010+05:30"
   },
   {
     "symbol": "TATACONSUM",
@@ -93,7 +93,7 @@
     "rvol": 1.0,
     "setup": "inside",
     "conviction": 70,
-    "updated_at": "2026-12-24T16:24:26.413286+05:30"
+    "updated_at": "2026-12-24T16:28:36.884010+05:30"
   },
   {
     "symbol": "HAVELLS",
@@ -109,7 +109,7 @@
     "rvol": 1.0,
     "setup": "inside",
     "conviction": 70,
-    "updated_at": "2026-12-24T16:24:26.413286+05:30"
+    "updated_at": "2026-12-24T16:28:36.884010+05:30"
   },
   {
     "symbol": "INDUSINDBK",
@@ -125,6 +125,6 @@
     "rvol": 1.5,
     "setup": "hvc",
     "conviction": 60,
-    "updated_at": "2026-12-24T16:24:26.413286+05:30"
+    "updated_at": "2026-12-24T16:28:36.884010+05:30"
   }
 ]
