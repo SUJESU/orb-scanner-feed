@@ -13,7 +13,7 @@
     "rvol": 1.18,
     "setup": "nr7",
     "conviction": 75,
-    "updated_at": "2026-12-29T17:07:45.703859+05:30"
+    "updated_at": "2026-12-29T17:14:59.288190+05:30"
   },
   {
     "symbol": "INFY",
@@ -29,7 +29,7 @@
     "rvol": 1.0,
     "setup": "nr7",
     "conviction": 75,
-    "updated_at": "2026-12-29T17:07:45.703859+05:30"
+    "updated_at": "2026-12-29T17:14:59.288190+05:30"
   },
   {
     "symbol": "HCLTECH",
@@ -45,7 +45,7 @@
     "rvol": 1.0,
     "setup": "nr7",
     "conviction": 75,
-    "updated_at": "2026-12-29T17:07:45.703859+05:30"
+    "updated_at": "2026-12-29T17:14:59.288190+05:30"
   },
   {
     "symbol": "TECHM",
@@ -61,7 +61,7 @@
     "rvol": 1.0,
     "setup": "nr7",
     "conviction": 75,
-    "updated_at": "2026-12-29T17:07:45.703859+05:30"
+    "updated_at": "2026-12-29T17:14:59.288190+05:30"
   },
   {
     "symbol": "DLF",
@@ -77,7 +77,7 @@
     "rvol": 1.0,
     "setup": "nr7",
     "conviction": 75,
-    "updated_at": "2026-12-29T17:07:45.703859+05:30"
+    "updated_at": "2026-12-29T17:14:59.288190+05:30"
   },
   {
     "symbol": "VOLTAS",
@@ -93,7 +93,7 @@
     "rvol": 1.0,
     "setup": "nr7",
     "conviction": 75,
-    "updated_at": "2026-12-29T17:07:45.703859+05:30"
+    "updated_at": "2026-12-29T17:14:59.288190+05:30"
   },
   {
     "symbol": "HAVELLS",
@@ -109,7 +109,7 @@
     "rvol": 1.0,
     "setup": "nr7",
     "conviction": 75,
-    "updated_at": "2026-12-29T17:07:45.703859+05:30"
+    "updated_at": "2026-12-29T17:14:59.288190+05:30"
   },
   {
     "symbol": "TATACONSUM",
@@ -125,6 +125,6 @@
     "rvol": 5.35,
     "setup": "hvc",
     "conviction": 65,
-    "updated_at": "2026-12-29T17:07:45.703859+05:30"
+    "updated_at": "2026-12-29T17:14:59.288190+05:30"
   }
 ]
