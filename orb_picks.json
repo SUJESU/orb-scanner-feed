@@ -13,7 +13,7 @@
     "rvol": 2.61,
     "setup": "hvc",
     "conviction": 65,
-    "updated_at": "2026-12-30T16:51:26.590895+05:30"
+    "updated_at": "2026-12-30T23:52:03.069674+05:30"
   },
   {
     "symbol": "TECHM",
@@ -29,7 +29,7 @@
     "rvol": 2.49,
     "setup": "hvc",
     "conviction": 65,
-    "updated_at": "2026-12-30T16:51:26.590895+05:30"
+    "updated_at": "2026-12-30T23:52:03.069674+05:30"
   },
   {
     "symbol": "HINDALCO",
@@ -45,7 +45,7 @@
     "rvol": 2.37,
     "setup": "hvc",
     "conviction": 65,
-    "updated_at": "2026-12-30T16:51:26.590895+05:30"
+    "updated_at": "2026-12-30T23:52:03.069674+05:30"
   },
   {
     "symbol": "DLF",
@@ -61,7 +61,7 @@
     "rvol": 2.35,
     "setup": "hvc",
     "conviction": 65,
-    "updated_at": "2026-12-30T16:51:26.590895+05:30"
+    "updated_at": "2026-12-30T23:52:03.069674+05:30"
   },
   {
     "symbol": "RELIANCE",
@@ -77,7 +77,7 @@
     "rvol": 2.19,
     "setup": "hvc",
     "conviction": 65,
-    "updated_at": "2026-12-30T16:51:26.590895+05:30"
+    "updated_at": "2026-12-30T23:52:03.069674+05:30"
   },
   {
     "symbol": "KOTAKBANK",
@@ -93,7 +93,7 @@
     "rvol": 1.98,
     "setup": "hvc",
     "conviction": 60,
-    "updated_at": "2026-12-30T16:51:26.590895+05:30"
+    "updated_at": "2026-12-30T23:52:03.069674+05:30"
   },
   {
     "symbol": "JSWSTEEL",
@@ -109,7 +109,7 @@
     "rvol": 1.4,
     "setup": "hvc",
     "conviction": 60,
-    "updated_at": "2026-12-30T16:51:26.590895+05:30"
+    "updated_at": "2026-12-30T23:52:03.069674+05:30"
   },
   {
     "symbol": "HDFCLIFE",
@@ -125,6 +125,6 @@
     "rvol": 1.36,
     "setup": "hvc",
     "conviction": 55,
-    "updated_at": "2026-12-30T16:51:26.590895+05:30"
+    "updated_at": "2026-12-30T23:52:03.069674+05:30"
   }
 ]
